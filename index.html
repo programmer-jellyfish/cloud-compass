@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Cloud Compass is an interactive guide to cloud computing, providers, service models and deployment types.">
+<title>Cloud Compass | Explore Cloud Computing</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap');
+:root{--ink:#24213b;--muted:#77748f;--purple:#7866d9;--purple2:#a99af5;--lav:#f0edff;--pink:#ffeaf4;--line:#e9e5f5;--white:#fff;--shadow:0 18px 50px rgba(75,61,133,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fbfaff;color:var(--ink);font-family:'DM Sans',sans-serif;line-height:1.6}h1,h2,h3,.brand{font-family:Poppins,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(251,250,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid rgba(233,229,245,.8)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;font-size:1.18rem;letter-spacing:-.5px;display:flex;align-items:center;gap:10px}.logo{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,#8d7be8,#c1a9f8);display:grid;place-items:center;color:white;font-size:18px;box-shadow:0 7px 16px #a99af566}.links{display:flex;gap:27px;color:#68647f;font-size:.9rem;font-weight:600}.links a:hover{color:var(--purple)}.nav-cta,.btn{border:0;border-radius:12px;padding:11px 17px;background:var(--purple);color:#fff;font-weight:700;cursor:pointer;box-shadow:0 8px 20px #7866d933;transition:.2s}.nav-cta:hover,.btn:hover{transform:translateY(-2px);background:#6552c6}
+.hero{padding:76px 0 64px;position:relative;overflow:hidden}.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(2px);z-index:-1}.hero:before{width:390px;height:390px;background:#eee9ff;right:-100px;top:-110px}.hero:after{width:230px;height:230px;background:#ffeaf4;left:-120px;bottom:-110px}.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#f0edff;color:#6d5acb;border:1px solid #e4defe;padding:7px 12px;border-radius:99px;font-size:.78rem;font-weight:700;letter-spacing:.3px}.eyebrow i{width:7px;height:7px;background:#8d7be8;border-radius:50%}h1{font-size:clamp(2.55rem,5vw,4.5rem);line-height:1.12;letter-spacing:-2.8px;margin:20px 0 18px}h1 span{color:var(--purple)}.hero p{color:var(--muted);font-size:1.08rem;max-width:560px;margin:0 0 27px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.btn.secondary{background:#fff;color:var(--purple);border:1px solid #e4def8;box-shadow:none}.hero-note{font-size:.8rem;color:#9691aa;margin-top:18px}.visual{background:linear-gradient(145deg,#f0edff,#fff1f7);border:1px solid #e9e2fc;border-radius:28px;padding:25px;box-shadow:var(--shadow);position:relative}.visual-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:23px}.visual-top strong{font-family:Poppins;font-size:.95rem}.live{font-size:.72rem;color:#4d9b78;background:#e5f8ef;border-radius:99px;padding:5px 9px;font-weight:700}.cloud-illustration{height:180px;display:grid;place-items:center;position:relative}.cloud-shape{width:190px;height:95px;border-radius:55px;background:linear-gradient(135deg,#a99af5,#7866d9);position:relative;box-shadow:0 18px 30px #7866d944}.cloud-shape:before,.cloud-shape:after{content:"";position:absolute;background:inherit;border-radius:50%}.cloud-shape:before{width:95px;height:95px;left:27px;top:-40px}.cloud-shape:after{width:76px;height:76px;right:25px;top:-28px}.cloud-symbol{position:absolute;z-index:2;color:white;font-size:45px;left:50%;top:50%;transform:translate(-50%,-43%)}.orbit{position:absolute;border:1px dashed #b9adef;border-radius:50%;width:275px;height:145px;transform:rotate(-17deg)}.orbit-dot{position:absolute;width:12px;height:12px;border-radius:50%;background:#f29cc5;box-shadow:0 0 0 6px #f29cc533}.orbit-dot.one{top:20px;left:35px}.orbit-dot.two{bottom:12px;right:30px;background:#8d7be8}.mini-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.mini-stat{background:#ffffffc9;border:1px solid #eee9fb;border-radius:14px;padding:12px;text-align:center}.mini-stat b{display:block;font-family:Poppins;color:#6655bd;font-size:1rem}.mini-stat small{font-size:.7rem;color:var(--muted)}
+section{padding:68px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 35px}.kicker{color:var(--purple);font-size:.75rem;text-transform:uppercase;letter-spacing:1.6px;font-weight:800}.section-head h2{font-size:2rem;letter-spacing:-.8px;margin:8px 0}.section-head p{color:var(--muted);margin:0}.provider-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.provider{background:#fff;border:1px solid var(--line);border-radius:20px;padding:23px;box-shadow:0 8px 26px #453b7610;transition:.2s}.provider:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.provider-head{display:flex;align-items:center;gap:12px;margin-bottom:15px}.provider-icon{width:43px;height:43px;border-radius:13px;display:grid;place-items:center;font-family:Poppins;font-weight:800;font-size:1.05rem}.aws{background:#fff2dc;color:#b87518}.azure{background:#e6f3ff;color:#2679ba}.gcp{background:#e9f7ee;color:#38865b}.provider h3{font-size:1.05rem;margin:0}.provider .sub{font-size:.75rem;color:var(--muted)}.provider p{font-size:.88rem;color:#716d85;min-height:67px}.tags{display:flex;gap:7px;flex-wrap:wrap}.tag{background:#f5f3fb;color:#71679e;padding:5px 9px;border-radius:8px;font-size:.7rem;font-weight:700}
+.compare{background:#f4f1ff}.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 30px #51418a0d}.compare table{width:100%;border-collapse:collapse;min-width:620px}.compare th,.compare td{padding:17px 20px;text-align:left;border-bottom:1px solid #f0edf7;font-size:.88rem}.compare th{font-family:Poppins;color:#6255a6;background:#faf9ff;font-size:.82rem}.compare td:first-child{font-weight:700;color:#4f4a68}.compare tr:last-child td{border-bottom:0}
+.models-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.model{padding:22px;border-radius:18px;border:1px solid var(--line);background:#fff}.model .letter{font-family:Poppins;font-size:2rem;font-weight:800;color:#a293ec}.model h3{margin:5px 0;font-size:1.05rem}.model p{color:var(--muted);font-size:.86rem;margin:0 0 12px}.example{font-size:.75rem;font-weight:700;color:#7969c5;background:#f3f0ff;display:inline-block;padding:5px 9px;border-radius:8px}
+.deployment{background:linear-gradient(135deg,#f4f0ff,#fff3f8)}.deployment-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.deploy-card{background:#ffffffd9;border:1px solid #ebe4f8;border-radius:18px;padding:22px}.deploy-card h3{font-size:1rem;margin:8px 0}.deploy-card p{font-size:.85rem;color:var(--muted);margin:0}.deploy-emoji{font-size:1.5rem}
+.quiz-box{max-width:720px;margin:auto;background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--shadow)}.quiz-top{display:flex;justify-content:space-between;color:var(--muted);font-size:.8rem;font-weight:700}.progress{height:6px;background:#f0edf8;border-radius:9px;margin:13px 0 22px;overflow:hidden}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,#8876e4,#c29ef1);transition:.3s}.quiz-box h3{font-size:1.2rem;margin:0 0 17px}.answers{display:grid;gap:10px}.answer{padding:12px 15px;border:1px solid #e9e5f3;border-radius:12px;background:#fff;text-align:left;font:inherit;color:var(--ink);cursor:pointer}.answer:hover{border-color:#a99af5;background:#faf9ff}.answer.correct{border-color:#70c59b;background:#effbf4}.answer.wrong{border-color:#e69aaa;background:#fff3f5}.quiz-feedback{min-height:27px;margin:13px 0;color:#6f6790;font-size:.86rem}.quiz-actions{display:flex;justify-content:space-between;align-items:center}.quiz-actions .btn:disabled{opacity:.4;cursor:not-allowed;transform:none}.result{text-align:center;padding:20px}.result strong{font-family:Poppins;font-size:2.4rem;color:var(--purple);display:block}
+footer{padding:28px 0;border-top:1px solid var(--line);color:#89849e;font-size:.8rem}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footer-inner strong{color:#6456a7;font-family:Poppins}
+@media(max-width:800px){.links{display:none}.hero-grid{grid-template-columns:1fr;gap:35px}.visual{max-width:520px;width:100%;margin:auto}.provider-grid,.models-grid,.deployment-grid{grid-template-columns:1fr}.provider p{min-height:0}.hero{padding-top:55px}section{padding:55px 0}}
+@media(max-width:480px){.wrap{width:min(100% - 28px,1120px)}.nav{height:64px}.nav-cta{padding:9px 12px;font-size:.78rem}.hero h1{letter-spacing:-1.8px}.mini-stats{gap:6px}.mini-stat{padding:10px 5px}.quiz-box{padding:20px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home"><span class="logo">☁</span> cloud compass</a>
+    <nav class="links"><a href="#providers">Providers</a><a href="#models">Service models</a><a href="#deployment">Deployment</a><a href="#quiz">Quick quiz</a></nav>
+    <a class="nav-cta" href="#providers">Explore cloud ↗</a>
+  </div>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><i></i> YOUR INTRODUCTION TO THE CLOUD</span>
+      <h1>Big ideas.<br><span>Infinite</span> possibilities.</h1>
+      <p>Explore the world of cloud computing, understand the platforms powering modern applications, and discover how services are delivered over the internet.</p>
+      <div class="hero-actions"><a class="btn" href="#providers">Explore providers ↗</a><a class="btn secondary" href="#models">Understand the basics</a></div>
+      <div class="hero-note">A beginner-friendly cloud computing guide · 2026</div>
+    </div>
+    <div class="visual">
+      <div class="visual-top"><strong>Cloud ecosystem</strong><span class="live">● Connected concepts</span></div>
+      <div class="cloud-illustration"><div class="orbit"><span class="orbit-dot one"></span><span class="orbit-dot two"></span></div><div class="cloud-shape"><span class="cloud-symbol">↗</span></div></div>
+      <div class="mini-stats"><div class="mini-stat"><b> IaaS </b><small>Infrastructure</small></div><div class="mini-stat"><b> PaaS </b><small>Platform</small></div><div class="mini-stat"><b> SaaS </b><small>Software</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="providers">
+  <div class="wrap">
+    <div class="section-head"><div class="kicker">The major players</div><h2>Meet the cloud providers</h2><p>Three widely used cloud platforms, each offering computing, storage, networking and a broad ecosystem of services.</p></div>
+    <div class="provider-grid">
+      <article class="provider"><div class="provider-head"><div class="provider-icon aws">aws</div><div><h3>Amazon Web Services</h3><div class="sub">By Amazon</div></div></div><p>A broad cloud platform with services for compute, storage, databases, analytics, machine learning and more.</p><div class="tags"><span class="tag">EC2</span><span class="tag">S3</span><span class="tag">Lambda</span></div></article>
+      <article class="provider"><div class="provider-head"><div class="provider-icon azure">A</div><div><h3>Microsoft Azure</h3><div class="sub">By Microsoft</div></div></div><p>A cloud platform known for its enterprise tools, hybrid-cloud capabilities and integration with Microsoft products.</p><div class="tags"><span class="tag">Virtual Machines</span><span class="tag">Blob Storage</span><span class="tag">Functions</span></div></article>
+      <article class="provider"><div class="provider-head"><div class="provider-icon gcp">G</div><div><h3>Google Cloud</h3><div class="sub">By Google</div></div></div><p>A cloud platform offering infrastructure, data analytics, AI services, containers and application hosting.</p><div class="tags"><span class="tag">Compute Engine</span><span class="tag">Cloud Storage</span><span class="tag">BigQuery</span></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="compare" id="comparison">
+  <div class="wrap">
+    <div class="section-head"><div class="kicker">At a glance</div><h2>Cloud provider comparison</h2><p>A quick look at each platform's ecosystem and common strengths.</p></div>
+    <div class="table-wrap"><table><thead><tr><th>Feature</th><th>AWS</th><th>Microsoft Azure</th><th>Google Cloud</th></tr></thead><tbody>
+      <tr><td>Provider</td><td>Amazon</td><td>Microsoft</td><td>Google</td></tr>
+      <tr><td>Compute</td><td>Amazon EC2</td><td>Azure Virtual Machines</td><td>Compute Engine</td></tr>
+      <tr><td>Object storage</td><td>Amazon S3</td><td>Azure Blob Storage</td><td>Cloud Storage</td></tr>
+      <tr><td>Serverless</td><td>AWS Lambda</td><td>Azure Functions</td><td>Cloud Run / Functions</td></tr>
+      <tr><td>Common strengths</td><td>Broad service range</td><td>Enterprise & hybrid cloud</td><td>Data & analytics</td></tr>
+    </tbody></table></div>
+  </div>
+</section>
+
+<section id="models">
+  <div class="wrap">
+    <div class="section-head"><div class="kicker">How cloud services work</div><h2>Three service models</h2><p>The service model describes how much of the technology stack the cloud provider manages for you.</p></div>
+    <div class="models-grid">
+      <article class="model"><div class="letter">I</div><h3>Infrastructure as a Service</h3><p>Rent virtualised computing resources such as servers, storage and networking. You manage the operating system and applications.</p><span class="example">Example: Amazon EC2</span></article>
+      <article class="model"><div class="letter">P</div><h3>Platform as a Service</h3><p>Use a managed environment to build, run and deploy applications without managing the underlying infrastructure.</p><span class="example">Example: Azure App Service</span></article>
+      <article class="model"><div class="letter">S</div><h3>Software as a Service</h3><p>Use complete software applications over the internet. The provider manages the application and infrastructure.</p><span class="example">Example: Microsoft 365</span></article>
+    </div>
+  </div>
+</section>
+
+<section class="deployment" id="deployment">
+  <div class="wrap">
+    <div class="section-head"><div class="kicker">Where does it run?</div><h2>Cloud deployment types</h2><p>Organisations choose a deployment approach based on control, flexibility, security and operational needs.</p></div>
+    <div class="deployment-grid">
+      <article class="deploy-card"><div class="deploy-emoji">🌐</div><h3>Public cloud</h3><p>Services are delivered over the internet using shared provider infrastructure. Resources are provisioned on demand.</p></article>
+      <article class="deploy-card"><div class="deploy-emoji">🏢</div><h3>Private cloud</h3><p>Cloud infrastructure is dedicated to a single organisation, offering greater control over its environment.</p></article>
+      <article class="deploy-card"><div class="deploy-emoji">🔗</div><h3>Hybrid cloud</h3><p>Combines private infrastructure with public cloud services, allowing data and applications to move between them.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="quiz">
+  <div class="wrap">
+    <div class="section-head"><div class="kicker">Check what you've learned</div><h2>Cloud knowledge check</h2><p>Five quick questions. How cloud-confident are you?</p></div>
+    <div class="quiz-box">
+      <div class="quiz-top"><span id="q-count">QUESTION 1 OF 5</span><span id="q-score">SCORE: 0</span></div>
+      <div class="progress"><span id="progress"></span></div>
+      <h3 id="question">What does IaaS stand for?</h3>
+      <div class="answers" id="answers"></div>
+      <div class="quiz-feedback" id="feedback" aria-live="polite"></div>
+      <div class="quiz-actions"><span style="font-size:.78rem;color:#918ba5">Choose one answer</span><button class="btn" id="next" disabled>Next question →</button></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap footer-inner"><span><strong>cloud compass</strong> · A beginner's guide to cloud computing</span><span>Created as a static web deployment project · 2026</span></div></footer>
+<script>
+const questions=[
+ {q:"What does IaaS stand for?",a:["Internet as a Software","Infrastructure as a Service","Integration as a System","Information as a Service"],c:1,why:"IaaS provides virtualised infrastructure such as compute, storage and networking."},
+ {q:"Which AWS service is commonly used for object storage?",a:["Amazon EC2","Amazon S3","AWS Lambda","Amazon RDS"],c:1,why:"Amazon S3 is an object storage service used to store and retrieve data."},
+ {q:"Which service model provides a ready-to-use application?",a:["IaaS","PaaS","SaaS","LAN"],c:2,why:"SaaS delivers complete software applications over the internet."},
+ {q:"What is a hybrid cloud?",a:["Only a public cloud","A mix of public and private cloud","A cloud with two providers only","A local computer network"],c:1,why:"Hybrid cloud combines private infrastructure with public cloud services."},
+ {q:"Which is a common benefit of cloud computing?",a:["No internet is ever needed","Fixed capacity only","On-demand resource scaling","Hardware must be purchased first"],c:2,why:"Cloud resources can be provisioned and scaled to match changing demand."}
+];
+let index=0,score=0,answered=false;
+const $=id=>document.getElementById(id);
+function render(){
+ const item=questions[index];answered=false;
+ $("q-count").textContent=`QUESTION ${index+1} OF ${questions.length}`;
+ $("q-score").textContent=`SCORE: ${score}`;
+ $("progress").style.width=`${index/questions.length*100}%`;
+ $("question").textContent=item.q;$("feedback").textContent="";$("next").disabled=true;
+ $("next").textContent=index===questions.length-1?"See my result →":"Next question →";
+ $("answers").innerHTML="";
+ item.a.forEach((answer,i)=>{const b=document.createElement("button");b.className="answer";b.textContent=answer;b.onclick=()=>choose(i);$("answers").appendChild(b)});
+}
+function choose(choice){
+ if(answered)return;answered=true;const item=questions[index];const buttons=[...document.querySelectorAll(".answer")];
+ buttons.forEach((b,i)=>{b.disabled=true;if(i===item.c)b.classList.add("correct");else if(i===choice)b.classList.add("wrong")});
+ if(choice===item.c){score++;$("feedback").textContent="Correct! "+item.why}else{$("feedback").textContent="Not quite. "+item.why}
+ $("q-score").textContent=`SCORE: ${score}`;$("next").disabled=false;
+}
+$("next").onclick=()=>{
+ if(!answered)return;
+ if(index<questions.length-1){index++;render()}else{
+ $("progress").style.width="100%";
+ $("q-count").textContent="QUIZ COMPLETE";$("q-score").textContent=`SCORE: ${score} / ${questions.length}`;
+ $("question").textContent="Your cloud knowledge snapshot";
+ $("answers").innerHTML=`<div class="result"><strong>${score}/${questions.length}</strong><p>${score===5?"Cloud brilliant! You've got the basics down.":score>=3?"Nice work! You're building a solid cloud foundation.":"Every cloud expert starts somewhere. Give the guide another read and try again."}</p><button class="btn" onclick="restart()">Try again ↻</button></div>`;
+ $("feedback").textContent="";$("next").style.display="none";
+ }
+};
+function restart(){index=0;score=0;$("next").style.display="inline-block";render()}
+render();
+</script>
+</body>
+</html>
